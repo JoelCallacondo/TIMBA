@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Ejecutar Poker",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}\\poker.py",
+      "console": "integratedTerminal",
+      "python": "C:\\Program Files\\Inkscape\\bin\\python.exe"
+    }
+  ]
+}
